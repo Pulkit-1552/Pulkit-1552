@@ -1,4 +1,3 @@
-# 💫 Pulkit Singhal | Developer & Creator
 
 <div align="center">
 
